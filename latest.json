@@ -1,0 +1,11 @@
+{
+  "version": "0.3.8",
+  "notes": "Gatekeeper 0.3.8",
+  "pub_date": "2026-12-18T22:24:29Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRLzBEbmZRakQvVjZEQlVkRkZXTmIxZlM5SE80U01aaUd6MFExOE5HZ3dNb1hhKzV4Y0xnT1kyZ2M2TWc0d0paMHhqNXJ1ZXJnZmRLQXIvSndTZ3RZc2IxN0pCNUlMamc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMyMTc3CWZpbGU6R2F0ZWtlZXBlci5hcHAudGFyLmd6CXZlcnNpb246MC4zLjgKN2Rtc3o2bTR6dmh1VXJFSC9PR2R0N2pkMWFXRUhxSmQ3aC9iUjZLaUhtL0oyMEh4UU1JTzBCNVF5VS94b2c0ZktTWEVyVHZVZ1J5MnQ3Q0tqdlB5QlE9PQo=",
+      "url": "https://api.github.com/repos/niknik9797/Gatekeep/releases/assets/903301549"
+    }
+  }
+}
